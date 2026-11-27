@@ -1,0 +1,59 @@
+# Cryptography — Segurança e Proteção de Dados
+
+Esta pasta reúne estudos sobre segurança da informação e proteção de dados durante o desenvolvimento de aplicações com Inteligência Artificial.
+
+## 1. Proteção de chaves de API
+
+As chaves de API permitem que uma aplicação acesse serviços externos.
+
+Boas práticas:
+
+- Não escrever chaves diretamente no código.
+- Não publicar chaves no GitHub.
+- Utilizar variáveis de ambiente ou gerenciadores de segredos.
+- Revogar e substituir chaves que forem expostas.
+
+## 2. Privacidade dos dados
+
+Ao utilizar modelos de IA, devemos ter cuidado com as informações enviadas.
+
+Evite compartilhar:
+
+- CPF;
+- Senhas;
+- Dados bancários;
+- Documentos pessoais;
+- Informações confidenciais.
+
+Consulte as políticas de privacidade e utilização de dados de cada provedor.
+
+## 3. Criptografia
+
+Criptografia é uma técnica utilizada para proteger informações, transformando dados legíveis em conteúdo que só pode ser compreendido mediante o processo adequado de descriptografia.
+
+Ela pode ser utilizada para proteger informações armazenadas ou transmitidas.
+
+### Conceitos importantes
+
+- **Texto original:** informação antes da criptografia.
+- **Texto cifrado:** informação após a criptografia.
+- **Chave criptográfica:** elemento utilizado pelo algoritmo para realizar operações criptográficas.
+- **Criptografia simétrica:** utiliza a mesma chave para cifrar e decifrar.
+- **Criptografia assimétrica:** utiliza um par de chaves, uma pública e outra privada.
+
+## 4. Segurança em aplicações de IA
+
+Além de proteger as chaves, precisamos considerar:
+
+- Privacidade dos prompts;
+- Proteção de arquivos enviados;
+- Controle de acesso;
+- Políticas de retenção de dados;
+- Segurança das respostas geradas;
+- Uso adequado de guardrails.
+
+## 5. Objetivo desta pasta
+
+Organizar os estudos sobre criptografia e segurança da informação e aplicar boas práticas nos projetos desenvolvidos com Python e Inteligência Artificial.
+
+**Importante:** guardrails não substituem criptografia, controle de acesso ou outras medidas de segurança.
